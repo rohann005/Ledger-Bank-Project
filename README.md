@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Banking app
 
 Express + MongoDB ledger (`Backend Project`) with a React + Vite frontend (`frontend`).
@@ -20,3 +21,6 @@ New users start with ₹0. One user has to be the system user:
 1. Register a user in the app and create an account for them.
 2. In MongoDB Atlas (Browse Collections > users), set `systemUser` to `true` on that user.
 3. Log in as them. An "Add initial funds" panel appears; it moves money from their first account into any account ID you paste in.
+=======
+# Ledger-Bank-Project
+>>>>>>> d8231b410e629a798f86f9c35dcad82786fc76a1
