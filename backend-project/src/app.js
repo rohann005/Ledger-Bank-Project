@@ -6,7 +6,7 @@ const cors = require("cors")
 const app = express()
 
 app.use(cors({
-    origin: "https://frontend-lemon-seven-74.vercel.app",
+    origin:["http://localhost:5173", "https://frontend-lemon-seven-74.vercel.app"],
     credentials: true,
 }))
 app.use(express.json())
