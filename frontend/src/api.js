@@ -1,5 +1,6 @@
 // Every call goes through /api (proxied to Express). Auth is the httpOnly cookie.
-const API_URL = import.meta.env.VITE_API_URL
+// Same-origin on purpose: Vite proxies /api locally, vercel.json does it in production.
+const API_URL = "/api"
 
 async function request(path, { method = "GET", body } = {}) {
   const res = await fetch(`${API_URL}${path}`, {
