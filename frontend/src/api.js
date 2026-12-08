@@ -1,6 +1,8 @@
 // Every call goes through /api (proxied to Express). Auth is the httpOnly cookie.
+const API_URL = import.meta.env.VITE_API_URL
+
 async function request(path, { method = "GET", body } = {}) {
-  const res = await fetch(`/api${path}`, {
+  const res = await fetch(`${API_URL}${path}`, {
     method,
     credentials: "include",
     headers: body ? { "Content-Type": "application/json" } : undefined,
